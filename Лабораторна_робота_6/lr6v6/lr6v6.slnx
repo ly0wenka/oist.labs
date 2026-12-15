@@ -3,5 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="../UnitTests.lr6v6/UnitTests.lr6v6.vcxproj" />
   <Project Path="lr6v6.vcxproj" />
 </Solution>
